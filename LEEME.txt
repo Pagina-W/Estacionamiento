@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 UbiPark (React)
-=======
-GOPARKING (React)
->>>>>>> origin/main
 =================
 VER LA PAGINA: doble clic en index.html.
 
